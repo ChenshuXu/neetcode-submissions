@@ -1,12 +1,20 @@
 # Custom Coding Practice
 
-Local interview exercises use Python's standard library. Each exercise README owns its
-contract, practice assumptions, and follow-ups. Read it before changing code or tests.
+Local interview exercises use Python's standard library. New exercises use one directly
+runnable Python file containing the problem, explanation, implementation, and a few inline
+examples/checks. Read its docstring, or the README of a legacy exercise, before editing.
 
 ## Find an exercise
 
 | Area | Entry point |
 | --- | --- |
+| Airbnb Text Justification (3 parts) | [Q001 single-file practice](airbnb/text_justification/solution.py) |
+| Airbnb Text Box Formatter (3 parts + long words) | [Q003 single-file practice](airbnb/text_box_formatter/solution.py) |
+| Airbnb Sound-Track Iterator | [Q002 single-file practice](airbnb/sound_track_iterator/solution.py) |
+| General Motors RateLimiter | [Q009 single-file practice](general_motors/rate_limiter/solution.py) |
+| Salesforce Flatten JSON | [Q250 practice](salesforce/flatten_json/README.md) |
+| Salesforce ATM Queue | [Q255 single-file practice](salesforce/atm_queue/solution.py) |
+| Salesforce Token Lease Pool | [Q269 single-file practice](salesforce/token_lease_pool/solution.py) |
 | Perplexity In-Memory File System | [Q001 practice](perplexity/in_memory_file_system/README.md) |
 | Lyft Stateful fetch_n | [Q004 practice](lyft/fetch_n/README.md) |
 | Rippling Task Scheduler | [Q058 practice](rippling/task_scheduler/README.md) |
@@ -63,10 +71,10 @@ cases; it does not measure unaided interview readiness.
 
 ## Create an exercise
 
-Follow the [template instructions](_template/README.md); keep the candidate blank when
-creating a practice starter. Put visible contract cases in `test_cases.py` and any tree,
-graph, or operation-replay adapter in the exercise's `run_tests.py`.
-
-The shared runner deep-copies case arguments before each call so in-place solutions cannot
-pollute later cases. Reuse it for new function-style packs. DoorDash's standalone snapshots
-keep their existing inline checks.
+Create one `custom_practice/<company>/<problem>/solution.py`, runnable directly with Python.
+Keep the problem statement and explanation in its docstring, followed by the implementation
+and a few inline examples/checks under `if __name__ == "__main__":`.
+Do not create a separate README, test file, runner, or framework for a new exercise.
+If Newton explicitly requests a blank starter or hints only, respect that reveal level.
+The existing multi-file template and shared runner are legacy infrastructure for existing
+exercises, not the default for new practice.
